@@ -18,6 +18,7 @@ My Master's research is a **cost-aware framework for forecasting cloud workloads
 
 | Project | What it does | Tech |
 |---|---|---|
+| [**CloudCast**](https://github.com/Bidarva/cloudcast) | Forecasts next-hour cloud CPU demand with a conformal 90% range and turns it into VM and cost savings | TensorFlow (LSTM) · FastAPI · Docker · AWS Lambda · GitHub Actions · Streamlit |
 | [**PaperPilot**](https://github.com/Bidarva/paperpilot-rag) | RAG assistant that answers questions about research papers, with citations to the paper and page | LangChain · AWS Bedrock · Pinecone · FastAPI · Streamlit |
 | **CostSense Agent** *(in progress)* | AI agent that turns workload forecasts into cloud scaling and cost decisions | LangGraph · AWS Bedrock · AWS Lambda |
 
