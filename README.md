@@ -18,6 +18,7 @@ My Master's research is a **cost-aware framework for forecasting cloud workloads
 
 | Project | What it does | Tech |
 |---|---|---|
+| [**TurboGuard**](https://github.com/Bidarva/turboguard) | Predictive maintenance MLOps: predicts engine remaining life with a 90% range, served on Kubernetes with drift monitoring | PyTorch · MLflow · ONNX · FastAPI · Kubernetes · Prometheus · Grafana · Terraform |
 | [**CloudCast**](https://github.com/Bidarva/cloudcast) | Forecasts next-hour cloud CPU demand with a conformal 90% range and turns it into VM and cost savings | TensorFlow (LSTM) · FastAPI · Docker · AWS Lambda · GitHub Actions · Streamlit |
 | [**PaperPilot**](https://github.com/Bidarva/paperpilot-rag) | RAG assistant that answers questions about research papers, with citations to the paper and page | LangChain · AWS Bedrock · Pinecone · FastAPI · Streamlit |
 | **CostSense Agent** *(in progress)* | AI agent that turns workload forecasts into cloud scaling and cost decisions | LangGraph · AWS Bedrock · AWS Lambda |
@@ -25,7 +26,7 @@ My Master's research is a **cost-aware framework for forecasting cloud workloads
 ### 🛠️ Tools I work with
 
 - **ML & AI:** Python · PyTorch / TensorFlow · scikit-learn · LangChain · RAG · Time Series Forecasting
-- **Cloud & MLOps:** AWS (Bedrock, Lambda) · Docker · FastAPI · GitHub Actions
+- **Cloud & MLOps:** AWS (Bedrock, Lambda, EKS) · Docker · Kubernetes · Terraform · MLflow · Prometheus · Grafana · FastAPI · GitHub Actions
 - **Data:** pandas · NumPy · SQL
 
 ### 🎯 What I'm looking for
