@@ -26,7 +26,7 @@ My Master's research is a **cost-aware framework for forecasting cloud workloads
 ### 🛠️ Tools I work with
 
 - **ML & AI:** Python · PyTorch / TensorFlow · scikit-learn · LangChain · RAG · Time Series Forecasting
-- **Cloud & MLOps:** AWS (Bedrock, Lambda, EKS) · Docker · Kubernetes · Terraform · MLflow · Prometheus · Grafana · FastAPI · GitHub Actions
+- **Cloud & MLOps:** AWS (Bedrock, Lambda) · Docker · Kubernetes · Terraform · MLflow · Prometheus · Grafana · FastAPI · GitHub Actions
 - **Data:** pandas · NumPy · SQL
 
 ### 🎯 What I'm looking for
